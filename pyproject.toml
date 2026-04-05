@@ -1,0 +1,13 @@
+[project]
+name = "mini-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.3",
+    "pytesseract>=0.3.13",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "uvicorn>=0.43.0",
+]
